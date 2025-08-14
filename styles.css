@@ -1,0 +1,75 @@
+/* Reset browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic body styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #000; /* Black background */
+    color: #f0f0f0; /* Off-white text */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+/* Stopwatch container */
+#stopwatch {
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+/* Time display */
+#time {
+    font-size: 22rem; /* Increased font size for the stopwatch */
+    font-weight: 700;
+    letter-spacing: 16px;
+}
+
+/* Live time display */
+#live-time {
+    font-size: 3rem; /* Increased font size for better visibility */
+    font-weight: 300;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    z-index: 2;
+}
+
+/* Date and month display */
+#date {
+    font-size: 3rem; /* Increased font size for better visibility */
+    font-weight: 300;
+    position: absolute;
+    bottom: 10px;
+    right: 38px;
+    z-index: 2;
+}
+
+/* Fullscreen mode */
+.fullscreen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Responsive adjustment for smaller screens */
+@media screen and (max-width: 768px) {
+    #time {
+        font-size: 10rem; /* Adjusted font size for mobile devices */
+    }
+    #live-time, #date {
+        font-size: 1rem;
+    }
+}
